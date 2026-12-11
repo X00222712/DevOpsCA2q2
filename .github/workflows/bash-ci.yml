@@ -1,7 +1,7 @@
 name: BASH CI
 on:
   push:
-    branches: [main]
+    branches: [BASH-CI]
     paths: ["**.sh"]
 
 jobs:
